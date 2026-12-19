@@ -1,0 +1,11 @@
+Accuracy: 89.29%
+
+Classification Report:
+              precision    recall  f1-score   support
+
+         ham       0.88      0.94      0.91        16
+    phishing       0.91      0.83      0.87        12
+
+    accuracy                           0.89        28
+   macro avg       0.90      0.89      0.89        28
+weighted avg       0.89      0.89      0.89        28
